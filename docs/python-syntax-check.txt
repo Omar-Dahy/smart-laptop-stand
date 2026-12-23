@@ -1,0 +1,3 @@
+AST syntax parsing only; no imports or application execution.
+tools/audio-converter/mp3towav.py: PASS
+archive/tft-pi-prototype/smart_stand_service.py: PASS

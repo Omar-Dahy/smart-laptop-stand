@@ -1,0 +1,1813 @@
+[
+  {
+    "source": "09-Rain-10min.mp3",
+    "size": 10016222,
+    "sha256": "31eacc2e005aac093ae49eb002ed0a99b77e4ccb10d70cf02e8fcec8246d87ba",
+    "destinations": [],
+    "decision": "Deferred media/audio asset; publication rights not established."
+  },
+  {
+    "source": "25-Ocean-10min.mp3",
+    "size": 11675521,
+    "sha256": "6913bcba77e5529c2a5327bdd1a1e18045598d534f5572375279250c6bb4361a",
+    "destinations": [],
+    "decision": "Deferred media/audio asset; publication rights not established."
+  },
+  {
+    "source": "30mm_90_degree_bracket_abs.stl",
+    "size": 46384,
+    "sha256": "d6e4a945b2d2386311acb52006a383ae5c72ee63b1473ff07e91a936f9bdff7f",
+    "destinations": [
+      "hardware/mechanical/30mm_90_degree_bracket_abs.stl"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "Blink/Blink.ino",
+    "size": 227,
+    "sha256": "800521788ea08d46707318abc46527e5978637791d3678e0ad250d9cb5b9632b",
+    "destinations": [],
+    "decision": "Superseded prototype/setup helper; inventoried, not selected. See variant discussion."
+  },
+  {
+    "source": "Blink/Blink.txt",
+    "size": 24,
+    "sha256": "a8152ed5fbf32f3a1842857262fdfbf3c713c36b15dc78a2a758644c4c248e30",
+    "destinations": [],
+    "decision": "Scratch/configuration/backup or duplicated source; may contain private configuration or GPS data; owner review in original."
+  },
+  {
+    "source": "Blink/build/esp32.esp32.esp32/Blink.ino.bin",
+    "size": 269840,
+    "sha256": "ba32f8f0e80a13115abc66138281ed5d37bf42f9d0e4b6b4e4f979480057ee03",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "Blink/build/esp32.esp32.esp32/Blink.ino.bootloader.bin",
+    "size": 25024,
+    "sha256": "408b544675fdea85800043f25da7fc533832d6280602e357f5e484d9754259bd",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "Blink/build/esp32.esp32.esp32/Blink.ino.elf",
+    "size": 5660964,
+    "sha256": "62b4025b18c09ccbffff1113b7f153f507a2804328333a190461a1316516e8b4",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "Blink/build/esp32.esp32.esp32/Blink.ino.map",
+    "size": 12048987,
+    "sha256": "7fd62516b185b82efe065d0eedd1b6fb512bcdd698fb20dae6ad10b8e26edba6",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "Blink/build/esp32.esp32.esp32/Blink.ino.merged.bin",
+    "size": 4194304,
+    "sha256": "7c8546113392d6fe404686f3152d0573fd4eb6500a4fe5611ddfb47b5a8ec49d",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "Blink/build/esp32.esp32.esp32/Blink.ino.partitions.bin",
+    "size": 3072,
+    "sha256": "aaae2888c5a6a348004b5b436f47abb25ae32e72d9003902955a998eda723edd",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "Blink/build/esp32.esp32.esp32/boot_app0.bin",
+    "size": 8192,
+    "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "Blink/build/esp32.esp32.esp32/build.options.json",
+    "size": 749,
+    "sha256": "b1f52a7ac280ed5abb204c40c721bb6ed703a97ec371e44fb6868a8e62a53eeb",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "Blink/build/esp32.esp32.esp32/flash_args",
+    "size": 172,
+    "sha256": "048195e67a62d2d0498e7be2d39b9a463f9ef6e045f5557107b7b0c36d475f37",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "Blink/build/esp32.esp32.esp32/partitions.csv",
+    "size": 260,
+    "sha256": "46c75a0243c80cae6a1a95cc28b47a29ff6c8239d370986c39332596758c17de",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "Blink/build/esp32.esp32.esp32/sdkconfig",
+    "size": 110991,
+    "sha256": "5f32c8f3c487f4f74f6de635cd9690bd04aec901b1429fd8fa86f626b422accd",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "Blink_bin/Blink.txt",
+    "size": 24,
+    "sha256": "a8152ed5fbf32f3a1842857262fdfbf3c713c36b15dc78a2a758644c4c248e30",
+    "destinations": [],
+    "decision": "Scratch/configuration/backup or duplicated source; may contain private configuration or GPS data; owner review in original."
+  },
+  {
+    "source": "Blink_bin/Blink_bin.ino",
+    "size": 611,
+    "sha256": "a2b2b0ad2128dc214e64f0cad8c9daa51cefd95a0deb9e3df399e42d9a556502",
+    "destinations": [],
+    "decision": "Superseded prototype/setup helper; inventoried, not selected. See variant discussion."
+  },
+  {
+    "source": "Blink_bin/build/esp32.esp32.esp32/Blink_bin.ino.bin",
+    "size": 269840,
+    "sha256": "be7b9e6bcadcc944806a683e25035b2c78bafd8a05c7b278f721b51909026cd6",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "Blink_bin/build/esp32.esp32.esp32/Blink_bin.ino.bootloader.bin",
+    "size": 25024,
+    "sha256": "408b544675fdea85800043f25da7fc533832d6280602e357f5e484d9754259bd",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "Blink_bin/build/esp32.esp32.esp32/Blink_bin.ino.elf",
+    "size": 5660984,
+    "sha256": "359625f3656bc830d3eb14d62ea7f07418d6b1c0f090e8a9ff0c804ce69f1bef",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "Blink_bin/build/esp32.esp32.esp32/Blink_bin.ino.map",
+    "size": 12049099,
+    "sha256": "def475368156286b19d9dbce7c4c656d41b0bb0dec391bacbdc09f6e678bbd89",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "Blink_bin/build/esp32.esp32.esp32/Blink_bin.ino.merged.bin",
+    "size": 4194304,
+    "sha256": "6ebad89b0759d0b94fcb5a619c3dbc8cd5dc48cb15a202e6a5ea91cd528d82c1",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "Blink_bin/build/esp32.esp32.esp32/Blink_bin.ino.partitions.bin",
+    "size": 3072,
+    "sha256": "aaae2888c5a6a348004b5b436f47abb25ae32e72d9003902955a998eda723edd",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "Blink_bin/build/esp32.esp32.esp32/boot_app0.bin",
+    "size": 8192,
+    "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "Blink_bin/build/esp32.esp32.esp32/build.options.json",
+    "size": 753,
+    "sha256": "e2b84794349d0fc1ef90523197af557b71e295a0f73a104cd82af8ad274ee163",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "Blink_bin/build/esp32.esp32.esp32/flash_args",
+    "size": 184,
+    "sha256": "d748b02f848340751132765a66a103a1f89d9fa6eb6ac03fb2381cf60e0c00e6",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "Blink_bin/build/esp32.esp32.esp32/New folder/Blink_bin.ino.bin",
+    "size": 269840,
+    "sha256": "be7b9e6bcadcc944806a683e25035b2c78bafd8a05c7b278f721b51909026cd6",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "Blink_bin/build/esp32.esp32.esp32/New folder/Blink_bin.ino.bootloader.bin",
+    "size": 25024,
+    "sha256": "408b544675fdea85800043f25da7fc533832d6280602e357f5e484d9754259bd",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "Blink_bin/build/esp32.esp32.esp32/New folder/Blink_bin.ino.partitions.bin",
+    "size": 3072,
+    "sha256": "aaae2888c5a6a348004b5b436f47abb25ae32e72d9003902955a998eda723edd",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "Blink_bin/build/esp32.esp32.esp32/New folder/boot_app0.bin",
+    "size": 8192,
+    "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "Blink_bin/build/esp32.esp32.esp32/New folder/Command.txt",
+    "size": 103,
+    "sha256": "6456a46fd5a8647a22a37cef5eeba8ccd1daeab9b455004c85e5da76240de94a",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "Blink_bin/build/esp32.esp32.esp32/New folder/flash_args",
+    "size": 184,
+    "sha256": "d748b02f848340751132765a66a103a1f89d9fa6eb6ac03fb2381cf60e0c00e6",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "Blink_bin/build/esp32.esp32.esp32/partitions.csv",
+    "size": 260,
+    "sha256": "46c75a0243c80cae6a1a95cc28b47a29ff6c8239d370986c39332596758c17de",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "Blink_bin/build/esp32.esp32.esp32/sdkconfig",
+    "size": 110991,
+    "sha256": "5f32c8f3c487f4f74f6de635cd9690bd04aec901b1429fd8fa86f626b422accd",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "important.txt",
+    "size": 19858,
+    "sha256": "3fd472f6432d5c48fd85b97dc216d4432183d496560bf17ac42103f977c9e6fd",
+    "destinations": [],
+    "decision": "Scratch/configuration/backup or duplicated source; may contain private configuration or GPS data; owner review in original."
+  },
+  {
+    "source": "New folder/Downloads.rar",
+    "size": 10064,
+    "sha256": "d6236f0a95447e7eba5d304d4ae27d03b978bb793ec1dd988e248ac5f43a0d33",
+    "destinations": [],
+    "decision": "Archive/binary tool; excluded. ZIP member inventory reviewed; mechanical ZIPs contain OBJ/MTL exports, STL equivalents included."
+  },
+  {
+    "source": "New folder/README.md",
+    "size": 8438,
+    "sha256": "fb8804956adc9b1651a8437000089f84cc94698e21647fa92bb67d8abc4f725b",
+    "destinations": [],
+    "decision": "Superseded prototype/setup helper; inventoried, not selected. See variant discussion."
+  },
+  {
+    "source": "New folder/smart_stand.ino",
+    "size": 8902,
+    "sha256": "8533118742a200d548a82155142ea1a55f41c99b74ad8ce413f54c5756dc3b00",
+    "destinations": [
+      "archive/tft-pi-prototype/smart_stand/smart_stand.ino"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "New folder/smart_stand.txt",
+    "size": 8902,
+    "sha256": "8533118742a200d548a82155142ea1a55f41c99b74ad8ce413f54c5756dc3b00",
+    "destinations": [],
+    "decision": "Scratch/configuration/backup or duplicated source; may contain private configuration or GPS data; owner review in original."
+  },
+  {
+    "source": "New folder/smart_stand_service.py",
+    "size": 7388,
+    "sha256": "e65589ae965cf7fed0abb83e88abace12d4adb0a42105b95c59176c258612ce3",
+    "destinations": [
+      "archive/tft-pi-prototype/smart_stand_service.py"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "New folder/smart_stand_service.txt",
+    "size": 7388,
+    "sha256": "e65589ae965cf7fed0abb83e88abace12d4adb0a42105b95c59176c258612ce3",
+    "destinations": [],
+    "decision": "Scratch/configuration/backup or duplicated source; may contain private configuration or GPS data; owner review in original."
+  },
+  {
+    "source": "New folder/webPage.h",
+    "size": 5130,
+    "sha256": "b920a948b7fefc3252372cf69a8504d91c7bfe259f56b3bd20f5fbc7a34c0d32",
+    "destinations": [
+      "archive/tft-pi-prototype/smart_stand/webPage.h"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "New folder/webPage.txt",
+    "size": 5130,
+    "sha256": "b920a948b7fefc3252372cf69a8504d91c7bfe259f56b3bd20f5fbc7a34c0d32",
+    "destinations": [],
+    "decision": "Scratch/configuration/backup or duplicated source; may contain private configuration or GPS data; owner review in original."
+  },
+  {
+    "source": "New folder (2)/build/MP3_to_WAV/Analysis-00.toc",
+    "size": 187540,
+    "sha256": "f2ed01d980c81883a3eacaa72bc3eba9dd63c10eea9b38a94819fada2a49caf0",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "New folder (2)/build/MP3_to_WAV/base_library.zip",
+    "size": 1401781,
+    "sha256": "47be8973afc06135b55b8a2a76aa143737ce88032118662b49b15f1d24ddadb6",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "New folder (2)/build/MP3_to_WAV/EXE-00.toc",
+    "size": 151727,
+    "sha256": "0480d54164b97afbb29afce9bec91976fbdcb6d72fd2a3f2238f94926aa2881b",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "New folder (2)/build/MP3_to_WAV/localpycs/pyimod01_archive.pyc",
+    "size": 4930,
+    "sha256": "95bc75fb1815443c6a51c4470dc254f44e2de2b66bb7dfd0c13541ff789c69e1",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "New folder (2)/build/MP3_to_WAV/localpycs/pyimod02_importers.pyc",
+    "size": 31802,
+    "sha256": "cc024a23c19a0ec13491f67cc7bf4a33c6947439f965d3154b03d46708da0801",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "New folder (2)/build/MP3_to_WAV/localpycs/pyimod03_ctypes.pyc",
+    "size": 6450,
+    "sha256": "e6017d5cef7ecb021c243170082978de1d699d1d0c27d2bd1ef221a9a169c69e",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "New folder (2)/build/MP3_to_WAV/localpycs/pyimod04_pywin32.pyc",
+    "size": 1679,
+    "sha256": "8956b968293913eaeb67654b56b65a955a4fa06e6179579738c6a460b6e6debb",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "New folder (2)/build/MP3_to_WAV/localpycs/struct.pyc",
+    "size": 305,
+    "sha256": "dc46cdfab7ea5bfd78e20ce81838a7a17666060827028564b0a2de0198aca964",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "New folder (2)/build/MP3_to_WAV/MP3_to_WAV.pkg",
+    "size": 83681231,
+    "sha256": "77bd1a1a31b814e0e65f6aec88d8807e959dabf31827835e05d3e59da763567a",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "New folder (2)/build/MP3_to_WAV/PKG-00.toc",
+    "size": 149951,
+    "sha256": "9d8e86f1595ab0576b74bd406785182409a873c805f742b0c04cd461be93a476",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "New folder (2)/build/MP3_to_WAV/PYZ-00.pyz",
+    "size": 1578758,
+    "sha256": "397e9eb7ac7ac9412188282226d2c57cb1a59a587d96075f3da190e1188e5330",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "New folder (2)/build/MP3_to_WAV/PYZ-00.toc",
+    "size": 17268,
+    "sha256": "b3f4f64004b777ac5d50263b3227632aded44f204639613aff739649b0e33f2e",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "New folder (2)/build/MP3_to_WAV/warn-MP3_to_WAV.txt",
+    "size": 2298,
+    "sha256": "6913b48932907138b4746dd9db4a00cb63e4e002693106eb88b88f5f60a43644",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "New folder (2)/build/MP3_to_WAV/xref-MP3_to_WAV.html",
+    "size": 279203,
+    "sha256": "8ff4e8043fce896663f8a7e39c54f3c7f3a422d05274e193dd7a7fd79c459206",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "New folder (2)/dist/MP3_to_WAV.exe",
+    "size": 84023759,
+    "sha256": "14bff33cbcac3bf14f1fb8cd4284606f28f1671a2e00bbb16034f713fb50b9d6",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "New folder (2)/ffmpeg.exe",
+    "size": 101339136,
+    "sha256": "c72a7d7342bb7448d000d6f0a2f3998c3d566b3e2f60b19db8da4ffb6925cdd3",
+    "destinations": [],
+    "decision": "Archive/binary tool; excluded. ZIP member inventory reviewed; mechanical ZIPs contain OBJ/MTL exports, STL equivalents included."
+  },
+  {
+    "source": "New folder (2)/ffprobe.exe",
+    "size": 101132288,
+    "sha256": "49b09581e91039391dfdae6e4575e5a07172147f46a5e6818834847815496e47",
+    "destinations": [],
+    "decision": "Archive/binary tool; excluded. ZIP member inventory reviewed; mechanical ZIPs contain OBJ/MTL exports, STL equivalents included."
+  },
+  {
+    "source": "New folder (2)/MP3_to_WAV.spec",
+    "size": 746,
+    "sha256": "49bdd164ef515fa29522d0adc5442d4d198e0f6c3242ffa68e92dce113034034",
+    "destinations": [],
+    "decision": "Superseded prototype/setup helper; inventoried, not selected. See variant discussion."
+  },
+  {
+    "source": "New folder (2)/mp3towav.py",
+    "size": 4863,
+    "sha256": "dc56212bfa17b51c56f7c97035401c394003ea8500c41ad742afb184f02f5f3a",
+    "destinations": [
+      "tools/audio-converter/mp3towav.py"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "New Text Document.txt",
+    "size": 21203,
+    "sha256": "887ad255fa177a1adf772d7282aba8e78b74855586de4e5a79dbb4eb26a90705",
+    "destinations": [],
+    "decision": "Scratch/configuration/backup or duplicated source; may contain private configuration or GPS data; owner review in original."
+  },
+  {
+    "source": "Output_Ocean.wav",
+    "size": 10584044,
+    "sha256": "51072fd411fb910a441bf2c27ac175e56b901b4cfdd332a616158cfd9801c615",
+    "destinations": [],
+    "decision": "Deferred media/audio asset; publication rights not established."
+  },
+  {
+    "source": "output_rain.wav",
+    "size": 10584044,
+    "sha256": "0326a11aa222b9babbd8c885fc0e0079dc4c2fdac25e14af1aeb800f7ac012c8",
+    "destinations": [],
+    "decision": "Deferred media/audio asset; publication rights not established."
+  },
+  {
+    "source": "PCB_PCB_Smart_Stand_IOT_2026-04-13.png",
+    "size": 31972,
+    "sha256": "bade41734a31b1719b13095d2b88db507764a75e45ed83ec1abd1605f753caad",
+    "destinations": [],
+    "decision": "Deferred media/audio asset; publication rights not established."
+  },
+  {
+    "source": "POD_5564314700.pdf",
+    "size": 22650,
+    "sha256": "b2b3fe7351d59ede4f2fd190685b34e55889081a40b2f78d77e64b7f7e65007b",
+    "destinations": [],
+    "decision": "Private courier proof of delivery; not a certificate of completion."
+  },
+  {
+    "source": "sheet_5080.stl",
+    "size": 684,
+    "sha256": "2650d83fa99eb8fc4fec3e1ef1c6af35d702456a2676b81545e7feac23dd3c59",
+    "destinations": [
+      "hardware/mechanical/sheet_5080.stl"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "Smart Stand Data/25-Ocean-10min.wav",
+    "size": 5292170,
+    "sha256": "a8c44e76f78b9a49ce935a214482a55b3ff934f0ab39b61d5ff27e503db5ef89",
+    "destinations": [],
+    "decision": "Deferred media/audio asset; publication rights not established."
+  },
+  {
+    "source": "Smart Stand Data/30mm_90_degree_bracket_ photo.png",
+    "size": 265887,
+    "sha256": "0d139a0362806df74a8a5ac225004e7f4937e6b0057fd383f3421fa40a42f60a",
+    "destinations": [],
+    "decision": "Deferred media/audio asset; publication rights not established."
+  },
+  {
+    "source": "Smart Stand Data/30mm_90_degree_bracket_abs.stl",
+    "size": 46384,
+    "sha256": "d6e4a945b2d2386311acb52006a383ae5c72ee63b1473ff07e91a936f9bdff7f",
+    "destinations": [
+      "hardware/mechanical/Smart Stand Data/30mm_90_degree_bracket_abs.stl"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "Smart Stand Data/b_\u0639\u0627\u064a\u0632\u0643_\u062a\u0644\u0641_\u0627\u0644\u0635\u0648\u0631\u0647_\u062f\u064a_.png",
+    "size": 1273762,
+    "sha256": "80f84c462e9c9854bb8f12746c7cc0a85e001ce0f10a9a1412d23ab3995e31ae",
+    "destinations": [],
+    "decision": "Deferred media/audio asset; publication rights not established."
+  },
+  {
+    "source": "Smart Stand Data/Back Half of stand photo.png",
+    "size": 78319,
+    "sha256": "fb0e1378b42b30ffce4db8cf4450cb2fc467a0cffde0de66b288b40b3bd22a5f",
+    "destinations": [],
+    "decision": "Deferred media/audio asset; publication rights not established."
+  },
+  {
+    "source": "Smart Stand Data/Back Half of stand.STL",
+    "size": 3284,
+    "sha256": "a3cbb9c1cb56e0b2555ce824d92db9938e904ff495c108dc155a6da4ddd74cdf",
+    "destinations": [
+      "hardware/mechanical/Smart Stand Data/Back Half of stand.STL"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "Smart Stand Data/eye.png",
+    "size": 6739,
+    "sha256": "826654ed147814dfbd552ce90f4d19910f1419b8a13b6cbcd3c2a1ddbfd36848",
+    "destinations": [],
+    "decision": "Deferred media/audio asset; publication rights not established."
+  },
+  {
+    "source": "Smart Stand Data/fan.png",
+    "size": 14103,
+    "sha256": "40924607bc72f7b92110d79e61df501a48c9c8856fba2f61c36d263e4dfad280",
+    "destinations": [],
+    "decision": "Deferred media/audio asset; publication rights not established."
+  },
+  {
+    "source": "Smart Stand Data/Front Half of stand photo.png",
+    "size": 69286,
+    "sha256": "7ad95026d1b235fcf27ebf0a714361435208a7103d8bbcffaae1b336a4d5956c",
+    "destinations": [],
+    "decision": "Deferred media/audio asset; publication rights not established."
+  },
+  {
+    "source": "Smart Stand Data/Front Half of stand.STL",
+    "size": 54084,
+    "sha256": "bc1d876020f9b3a188f9394a25702bc7155831542f5382a06484077b33fafb7b",
+    "destinations": [
+      "hardware/mechanical/Smart Stand Data/Front Half of stand.STL"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "Smart Stand Data/full stand.png",
+    "size": 130530,
+    "sha256": "477bb88a0680aed23733f430184946758a58b66eefc87b3a4977a87c2de694db",
+    "destinations": [],
+    "decision": "Deferred media/audio asset; publication rights not established."
+  },
+  {
+    "source": "Smart Stand Data/lcd-image-converter-20190317.zip",
+    "size": 11954969,
+    "sha256": "ee0d9576dd95dfc1406d6824c7b664c7e88d4206c8b8beb80504f9ba11eaae17",
+    "destinations": [],
+    "decision": "Archive/binary tool; excluded. ZIP member inventory reviewed; mechanical ZIPs contain OBJ/MTL exports, STL equivalents included."
+  },
+  {
+    "source": "Smart Stand Data/LCDAssistant.zip",
+    "size": 444089,
+    "sha256": "402477d87398703e2fd2b605226ef69d8c2b6a0cbc325a08683c014d339d98ce",
+    "destinations": [],
+    "decision": "Archive/binary tool; excluded. ZIP member inventory reviewed; mechanical ZIPs contain OBJ/MTL exports, STL equivalents included."
+  },
+  {
+    "source": "Smart Stand Data/lock photo.png",
+    "size": 320867,
+    "sha256": "8d12659d7ee0098e7262487f97402dbbdcf8f894783df3f23f379f5b91ae078b",
+    "destinations": [],
+    "decision": "Deferred media/audio asset; publication rights not established."
+  },
+  {
+    "source": "Smart Stand Data/lock.STL",
+    "size": 1484,
+    "sha256": "1d484e38e933e7bca9a41d28943a3997c2f6efce106c5c0fe2c71dd957fbb77a",
+    "destinations": [
+      "hardware/mechanical/Smart Stand Data/lock.STL"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "Smart Stand Data/mute.png",
+    "size": 8736,
+    "sha256": "17182a7aec5af882b648d98b75f15741b14f7730e6005b6e197124bdc01e9a61",
+    "destinations": [],
+    "decision": "Deferred media/audio asset; publication rights not established."
+  },
+  {
+    "source": "Smart Stand Data/Ocean-2min_2.wav",
+    "size": 5292170,
+    "sha256": "a8c44e76f78b9a49ce935a214482a55b3ff934f0ab39b61d5ff27e503db5ef89",
+    "destinations": [],
+    "decision": "Deferred media/audio asset; publication rights not established."
+  },
+  {
+    "source": "Smart Stand Data/omar.STL",
+    "size": 52484,
+    "sha256": "543ed10d26c2dd02e3f951c71468606cc7b9a398bb9c644d962bfcd5b5a10537",
+    "destinations": [
+      "hardware/mechanical/Smart Stand Data/omar.STL"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "Smart Stand Data/openhardwaremonitor-v0.9.6.zip",
+    "size": 503277,
+    "sha256": "5e238c36ae5f8a8ab9aa5e6fa3c568967d61953393384c7c8fd6370f8bc86b85",
+    "destinations": [],
+    "decision": "Archive/binary tool; excluded. ZIP member inventory reviewed; mechanical ZIPs contain OBJ/MTL exports, STL equivalents included."
+  },
+  {
+    "source": "Smart Stand Data/PCB.png",
+    "size": 90073,
+    "sha256": "2ea1e16bcabd512c8713b43738c2cdec8630d131aa6932dffa76fe9f92d9b239",
+    "destinations": [],
+    "decision": "Deferred media/audio asset; publication rights not established."
+  },
+  {
+    "source": "Smart Stand Data/PCB_PCB_Smart_Stand_IOT_2026-04-05 (1).pdf",
+    "size": 218795,
+    "sha256": "d865e0e91656b87cb89fa348cdc677a2a4d387c695abc025b75ff90f933fdea1",
+    "destinations": [
+      "hardware/exports/PCB_PCB_Smart_Stand_IOT_2026-04-05 (1).pdf"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "Smart Stand Data/PCB_PCB_Smart_Stand_IOT_2026-04-05 (2).pdf",
+    "size": 216140,
+    "sha256": "fc9b2a9693abc4a08de6459e003624f37b110120fcb8ade17320146dabe7c38d",
+    "destinations": [
+      "hardware/exports/PCB_PCB_Smart_Stand_IOT_2026-04-05 (2).pdf"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "Smart Stand Data/PCB_PCB_Smart_Stand_IOT_2026-04-05.pdf",
+    "size": 217498,
+    "sha256": "f1033f9e5d5e74bd6cd292a0272c9991e0163ece948ce7a7fabe6919d344b91d",
+    "destinations": [
+      "hardware/exports/PCB_PCB_Smart_Stand_IOT_2026-04-05.pdf"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "Smart Stand Data/PCB_PCB_Smart_Stand_IOT_2026-04-13.png",
+    "size": 31972,
+    "sha256": "bade41734a31b1719b13095d2b88db507764a75e45ed83ec1abd1605f753caad",
+    "destinations": [],
+    "decision": "Deferred media/audio asset; publication rights not established."
+  },
+  {
+    "source": "Smart Stand Data/photo_2026-04-02_16-13-34.jpg",
+    "size": 197860,
+    "sha256": "214824d5b76e47a6649448387789c0ead05b9ec2b98fd729a321196bf7ad9227",
+    "destinations": [],
+    "decision": "Deferred media/audio asset; publication rights not established."
+  },
+  {
+    "source": "Smart Stand Data/photo_2026-04-02_16-13-39.jpg",
+    "size": 157361,
+    "sha256": "6e67ff5757f4d610850df8913a4f7cff0d8580cea3d2182a0120267fb59e2786",
+    "destinations": [],
+    "decision": "Deferred media/audio asset; publication rights not established."
+  },
+  {
+    "source": "Smart Stand Data/photo_2026-04-02_16-13-41.jpg",
+    "size": 194476,
+    "sha256": "c1d3fcfda27f3d07490ecb6dfb12c707bce608259f309eebb3da4dd47d2f154c",
+    "destinations": [],
+    "decision": "Deferred media/audio asset; publication rights not established."
+  },
+  {
+    "source": "Smart Stand Data/photo_2026-04-02_16-13-43.jpg",
+    "size": 137889,
+    "sha256": "3405589261c6ee7ea47112eb997c95a2b7294efb29783e5511a16a46e0f99702",
+    "destinations": [],
+    "decision": "Deferred media/audio asset; publication rights not established."
+  },
+  {
+    "source": "Smart Stand Data/photo_2026-04-02_16-13-45.jpg",
+    "size": 135729,
+    "sha256": "35f63a1477f7ffffb2f65f1e04532499472748a1e3447a25ee9e91f4afe411ea",
+    "destinations": [],
+    "decision": "Deferred media/audio asset; publication rights not established."
+  },
+  {
+    "source": "Smart Stand Data/photo_2026-04-02_16-13-47.jpg",
+    "size": 170137,
+    "sha256": "3b924c8ebf5c0081e4247c1ea71feb8ca522eadae9a98697da9a9f5a47a941ac",
+    "destinations": [],
+    "decision": "Deferred media/audio asset; publication rights not established."
+  },
+  {
+    "source": "Smart Stand Data/photo_2026-04-02_16-13-49.jpg",
+    "size": 116355,
+    "sha256": "0e8a128e5ec6490cf0ad6a0d60cf54ebf3e7cca20345230602ee60b1f2a85c39",
+    "destinations": [],
+    "decision": "Deferred media/audio asset; publication rights not established."
+  },
+  {
+    "source": "Smart Stand Data/photo_2026-04-02_16-13-50.jpg",
+    "size": 116355,
+    "sha256": "0e8a128e5ec6490cf0ad6a0d60cf54ebf3e7cca20345230602ee60b1f2a85c39",
+    "destinations": [],
+    "decision": "Deferred media/audio asset; publication rights not established."
+  },
+  {
+    "source": "Smart Stand Data/POD_5564314700 (1).pdf",
+    "size": 22651,
+    "sha256": "c84b3bfca50f75a47891e2e293a564749a61e712f61257e22a826a2904b0cf0a",
+    "destinations": [],
+    "decision": "Private courier proof of delivery; not a certificate of completion."
+  },
+  {
+    "source": "Smart Stand Data/POD_5564314700.pdf",
+    "size": 9039,
+    "sha256": "7b40d5bb374f95df9e928f8012342785bf9831f1881f58129e6971acbf3388f1",
+    "destinations": [],
+    "decision": "Private courier proof of delivery; not a certificate of completion."
+  },
+  {
+    "source": "Smart Stand Data/Rain-10min.wav",
+    "size": 27597708,
+    "sha256": "6e9221f341a184759f91d339fdf738312c7110e970b50ad90ea6b85f4882c0dc",
+    "destinations": [],
+    "decision": "Deferred media/audio asset; publication rights not established."
+  },
+  {
+    "source": "Smart Stand Data/Rain-2min.wav",
+    "size": 5292168,
+    "sha256": "923f8ff57e00338ccb13c34821b848cc7c1769d0d1e846ea89e64025f61f0bb1",
+    "destinations": [],
+    "decision": "Deferred media/audio asset; publication rights not established."
+  },
+  {
+    "source": "Smart Stand Data/Schematic_Smart_Stand_IOT_2026-04-13.png",
+    "size": 107149,
+    "sha256": "1f7cabde01d401f30596c2e36ed97d8b9fe2ae13a2349d225d787b5a9429f05b",
+    "destinations": [],
+    "decision": "Deferred media/audio asset; publication rights not established."
+  },
+  {
+    "source": "Smart Stand Data/Smart Stand 01/Smart_Stand_01.glb",
+    "size": 14168,
+    "sha256": "41171a9d560f1a3c1bd4cb2879ab928194f32febcf6feb2eb54c21a18acb0f56",
+    "destinations": [],
+    "decision": "Deferred media/audio asset; publication rights not established."
+  },
+  {
+    "source": "Smart Stand Data/Smart Stand 01/Smart_Stand_01.stl",
+    "size": 4884,
+    "sha256": "7653146f28f3d87030cc0f8278682e8176f57194915733a20b6690463fe841c0",
+    "destinations": [
+      "hardware/mechanical/Smart Stand Data/Smart Stand 01/Smart_Stand_01.stl"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "Smart Stand Data/Smart Stand 01/Smart_Stand_01.svg",
+    "size": 1044,
+    "sha256": "14faf148c8af3dad69a12fa27850595e8cd3bb7668c058a591f1ae6092b93127",
+    "destinations": [],
+    "decision": "Deferred media/audio asset; publication rights not established."
+  },
+  {
+    "source": "Smart Stand Data/Smart Stand 01/Smart_Stand_01.zip",
+    "size": 1337,
+    "sha256": "34229c77328041958d68a255ad24278b28bbd377300e53d45d3d918242fc928b",
+    "destinations": [],
+    "decision": "Archive/binary tool; excluded. ZIP member inventory reviewed; mechanical ZIPs contain OBJ/MTL exports, STL equivalents included."
+  },
+  {
+    "source": "Smart Stand Data/Smart Stand 02/Smart_Stand_02.glb",
+    "size": 14168,
+    "sha256": "596aa85a431ba3a0a3d19c579160c8ac8356b5cebf8d97495437db83465118cd",
+    "destinations": [],
+    "decision": "Deferred media/audio asset; publication rights not established."
+  },
+  {
+    "source": "Smart Stand Data/Smart Stand 02/Smart_Stand_02.stl",
+    "size": 4884,
+    "sha256": "7653146f28f3d87030cc0f8278682e8176f57194915733a20b6690463fe841c0",
+    "destinations": [
+      "hardware/mechanical/Smart Stand Data/Smart Stand 02/Smart_Stand_02.stl"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "Smart Stand Data/Smart Stand 02/Smart_Stand_02.svg",
+    "size": 1044,
+    "sha256": "14faf148c8af3dad69a12fa27850595e8cd3bb7668c058a591f1ae6092b93127",
+    "destinations": [],
+    "decision": "Deferred media/audio asset; publication rights not established."
+  },
+  {
+    "source": "Smart Stand Data/Smart Stand 02/Smart_Stand_02.zip",
+    "size": 1264,
+    "sha256": "81abad0587b3ab443025ef54e7bdbf812654c986ceb82bfdc6a06a427e6ef23b",
+    "destinations": [],
+    "decision": "Archive/binary tool; excluded. ZIP member inventory reviewed; mechanical ZIPs contain OBJ/MTL exports, STL equivalents included."
+  },
+  {
+    "source": "Smart Stand Data/Smart_Stand_02 (1).stl",
+    "size": 9084,
+    "sha256": "56ad508c5bc3336784c5a5467bb43ed38a80d991205574ed6d290b470077259a",
+    "destinations": [
+      "hardware/mechanical/Smart Stand Data/Smart_Stand_02 (1).stl"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "Smart Stand Data/Smart_Stand_02 (2).stl",
+    "size": 9084,
+    "sha256": "ce1c2be04568802e094bd21b95caa7c69d809f844de8e6ebcac500aa4c0733f0",
+    "destinations": [
+      "hardware/mechanical/Smart Stand Data/Smart_Stand_02 (2).stl"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "Smart Stand Data/Smart_Stand_02.stl",
+    "size": 8684,
+    "sha256": "8a85c73a118a537f29b4e7f9310c97b0ee7e89453fb3baa981783ac5ccee9c0c",
+    "destinations": [
+      "hardware/mechanical/Smart Stand Data/Smart_Stand_02.stl"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "Smart Stand Data/sound_2002.wav",
+    "size": 10584140,
+    "sha256": "36e992179b62face8c1c25abc8fe5ab68e3238bdf351587b0ac028a5e82f47b7",
+    "destinations": [],
+    "decision": "Deferred media/audio asset; publication rights not established."
+  },
+  {
+    "source": "Smart Stand Data/stand 01.stl",
+    "size": 43184,
+    "sha256": "12f4a89b206f4318337fc249bae02054c96f5c383a32a38460bd3cbf8fea0c78",
+    "destinations": [
+      "hardware/mechanical/Smart Stand Data/stand 01.stl"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "Smart Stand Data/stand 02.stl",
+    "size": 17584,
+    "sha256": "0311b2adddcad47567f11f3da901c9161551c4a9695c0990b4d9a0c42cf9b3ba",
+    "destinations": [
+      "hardware/mechanical/Smart Stand Data/stand 02.stl"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "Smart Stand Data/stand 03.stl",
+    "size": 1984,
+    "sha256": "5ca48e29042a2ec75a9a757d62784e7ecd823fab0aa788b2e2c4e786a51ea317",
+    "destinations": [
+      "hardware/mechanical/Smart Stand Data/stand 03.stl"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "Smart Stand Data/stand 04.stl",
+    "size": 1984,
+    "sha256": "b1d068b6efa341d4ee0abf86143d30afdcd1c558df1f992e71e0ef0dbdb34bf1",
+    "destinations": [
+      "hardware/mechanical/Smart Stand Data/stand 04.stl"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "Smart Stand Data/support.STL",
+    "size": 684,
+    "sha256": "88f5d8d4181c47c90b8b7187ba56a889c7e69c30452e81de1726738a591341f3",
+    "destinations": [
+      "hardware/mechanical/Smart Stand Data/support.STL"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "Smart Stand Data/temperature.png",
+    "size": 7051,
+    "sha256": "2ccb1cd208e7fe6f83ae33ea2fb2f1c9a62562c9db384d5201e61a45d3aeaeb3",
+    "destinations": [],
+    "decision": "Deferred media/audio asset; publication rights not established."
+  },
+  {
+    "source": "Smart Stand Data/toys.png",
+    "size": 10188,
+    "sha256": "8276eb8f7524568443b3fde1d0062eb2de04e285e4b073c5061d09cefa0b8371",
+    "destinations": [],
+    "decision": "Deferred media/audio asset; publication rights not established."
+  },
+  {
+    "source": "Smart Stand Data/Tremendous Jaagub (1).stl",
+    "size": 6684,
+    "sha256": "2fa984a4b491e939ad83cb8e165201b10c3aa6aa2deded650a21dc14c6697337",
+    "destinations": [
+      "hardware/mechanical/Smart Stand Data/Tremendous Jaagub (1).stl"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "Smart Stand Data/Tremendous Jaagub (2).stl",
+    "size": 9684,
+    "sha256": "9e1291ea6d04c42494a94046354164d794922b88cf8add4a8cc0c02d4acc4c6b",
+    "destinations": [
+      "hardware/mechanical/Smart Stand Data/Tremendous Jaagub (2).stl"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "Smart Stand Data/Tremendous Jaagub (3) (1).stl",
+    "size": 4284,
+    "sha256": "99f4d565d2e2c10b3ed35e07cf41f11e80609291434c37377dd0c2ada8edd0c7",
+    "destinations": [
+      "hardware/mechanical/Smart Stand Data/Tremendous Jaagub (3) (1).stl"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "Smart Stand Data/Tremendous Jaagub (3).stl",
+    "size": 4284,
+    "sha256": "99f4d565d2e2c10b3ed35e07cf41f11e80609291434c37377dd0c2ada8edd0c7",
+    "destinations": [
+      "hardware/mechanical/Smart Stand Data/Tremendous Jaagub (3).stl"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "Smart Stand Data/Tremendous Jaagub (4).stl",
+    "size": 4884,
+    "sha256": "7653146f28f3d87030cc0f8278682e8176f57194915733a20b6690463fe841c0",
+    "destinations": [
+      "hardware/mechanical/Smart Stand Data/Tremendous Jaagub (4).stl"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "Smart Stand Data/Tremendous Jaagub.stl",
+    "size": 1484,
+    "sha256": "ff277d736846be796ac6f0fa69fd53dc1c3a87fdfa1bc4edbf5f66abd59a236a",
+    "destinations": [
+      "hardware/mechanical/Smart Stand Data/Tremendous Jaagub.stl"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "Smart Stand Data/volume-down.png",
+    "size": 7840,
+    "sha256": "b4648e74df7b02d7a8f21cf3a9c220dac558128181b78c203dae6291328f233d",
+    "destinations": [],
+    "decision": "Deferred media/audio asset; publication rights not established."
+  },
+  {
+    "source": "Smart Stand Data/volume-high.png",
+    "size": 13856,
+    "sha256": "fac730c0176fe10af79cd3edffbd8b869b9a6d3577af6388bae2c33b5d023c2e",
+    "destinations": [],
+    "decision": "Deferred media/audio asset; publication rights not established."
+  },
+  {
+    "source": "Smart Stand Data/volume-mute.png",
+    "size": 16930,
+    "sha256": "716fc287e78e919032fead1b08d6aa15ca5c8add8f0a1c6c82ddd1e6a35ac25b",
+    "destinations": [],
+    "decision": "Deferred media/audio asset; publication rights not established."
+  },
+  {
+    "source": "Smart Stand Data/volume-up.png",
+    "size": 8510,
+    "sha256": "c89d6b0c6c541222677e23c6e80b7ca82afaff6300ba1eaf45053871e3971227",
+    "destinations": [],
+    "decision": "Deferred media/audio asset; publication rights not established."
+  },
+  {
+    "source": "Smart Stand Data/website photo.png",
+    "size": 79502,
+    "sha256": "dfccc60a838c7a4f5322ba0f7ac7b21c046840508f0995cefc0db3caec9fef47",
+    "destinations": [],
+    "decision": "Deferred media/audio asset; publication rights not established."
+  },
+  {
+    "source": "Smart Stand Data/wi-fi-icon.png",
+    "size": 10995,
+    "sha256": "f3a4d5757596dd16db2a897ea6eccb92f9006d6eea7af3d2345d2384e50ae1d2",
+    "destinations": [],
+    "decision": "Deferred media/audio asset; publication rights not established."
+  },
+  {
+    "source": "Smart Stand Data/wifi-signal.png",
+    "size": 17888,
+    "sha256": "fd7953269fce7ab9c88a0f7b1528cb1042b098cd9b9d30b6f77354ef22ad30a3",
+    "destinations": [],
+    "decision": "Deferred media/audio asset; publication rights not established."
+  },
+  {
+    "source": "Smart Stand Data/wifi.png",
+    "size": 9485,
+    "sha256": "a64a1340592fd34e221508673285cff6feede51c3507e7589a52143d248f6593",
+    "destinations": [],
+    "decision": "Deferred media/audio asset; publication rights not established."
+  },
+  {
+    "source": "Smart_Stand_02.stl",
+    "size": 9084,
+    "sha256": "dd772549fad43c2b45672c9335c29b3e2ff14073e332c6c50d19f35a0621df8e",
+    "destinations": [
+      "hardware/mechanical/Smart_Stand_02.stl"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "smart_stand_iot/Access Point/smart_stand_iot.ino",
+    "size": 5754,
+    "sha256": "53f60c1d017bb3ce7b5c9ad8aa7c973cf86e85fd754eea8c6312119d02a0c360",
+    "destinations": [
+      "examples/smart_stand_iot/smart_stand_iot.ino"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "smart_stand_iot/Access Point/webPage - Copy.h",
+    "size": 4598,
+    "sha256": "c26a56bbfd7e5bf4b52e3323114a7ba84da6c0d48f2ff9def2eb548687a11515",
+    "destinations": [],
+    "decision": "Superseded prototype/setup helper; inventoried, not selected. See variant discussion."
+  },
+  {
+    "source": "smart_stand_iot/Access Point/webPage - Copy.html",
+    "size": 4494,
+    "sha256": "2ed24e6bfbf18452777d44fdf0978d47b366ae135d602ad0528f9e2a1e169c80",
+    "destinations": [],
+    "decision": "Superseded prototype/setup helper; inventoried, not selected. See variant discussion."
+  },
+  {
+    "source": "smart_stand_iot/Access Point/webPage.h",
+    "size": 4598,
+    "sha256": "c26a56bbfd7e5bf4b52e3323114a7ba84da6c0d48f2ff9def2eb548687a11515",
+    "destinations": [
+      "examples/smart_stand_iot/webPage.h"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "smart_stand_iot/DS18B20_Temperature_Sensor/DS18B20_Temperature_Sensor.ino",
+    "size": 895,
+    "sha256": "6a648bee33d8e8300d944b33b1a251366e24aa4d281666456ff5400fcb535063",
+    "destinations": [
+      "examples/DS18B20_Temperature_Sensor/DS18B20_Temperature_Sensor.ino"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "smart_stand_iot/fan_test/fan_test.ino",
+    "size": 908,
+    "sha256": "aaaf5716badd99c16be2e97124334b68822da96abcc9acd86d95ee628eeb5e11",
+    "destinations": [
+      "examples/fan_test/fan_test.ino"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "smart_stand_iot/led_ws2812/led_ws2812.ino",
+    "size": 2608,
+    "sha256": "9e7920ffc8f8027a10cf301b707cdda46cd82406773c68daf0678141e49df64a",
+    "destinations": [
+      "examples/led_ws2812/led_ws2812.ino"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "smart_stand_iot/oled_plus_rtotary/code/code.ino",
+    "size": 1436,
+    "sha256": "48f00167dede54b990dbc9cd8671252840783b7f5e24a79323402f25e03dff64",
+    "destinations": [
+      "examples/oled_plus_rtotary/code/code.ino"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "smart_stand_iot/oled_plus_rtotary/code/icons.txt",
+    "size": 320,
+    "sha256": "01858c5ec71b5e62e663e80c20a878353bd76ac06f448d743af17246b9ed4c22",
+    "destinations": [],
+    "decision": "Scratch/configuration/backup or duplicated source; may contain private configuration or GPS data; owner review in original."
+  },
+  {
+    "source": "smart_stand_iot/oled_plus_rtotary/code/New Text Document.txt",
+    "size": 4996,
+    "sha256": "8d45a2e770341336b0ca70c62c8a6a240a43876ee459bd8677b97eab77e5d085",
+    "destinations": [],
+    "decision": "Scratch/configuration/backup or duplicated source; may contain private configuration or GPS data; owner review in original."
+  },
+  {
+    "source": "smart_stand_iot/sdcard_upload_DAC_OLED/note___upload_on_SD_CARD_and_play_on_dac.txt",
+    "size": 10626,
+    "sha256": "5923f2f0551880451ad29afe32215802f27bf211b0e8c7ecc4ad573246052226",
+    "destinations": [],
+    "decision": "Scratch/configuration/backup or duplicated source; may contain private configuration or GPS data; owner review in original."
+  },
+  {
+    "source": "smart_stand_iot/sdcard_upload_DAC_OLED/sdcard_upload_DAC_OLED.ino",
+    "size": 9590,
+    "sha256": "d93679678ce283b966d5738811d4b091157b50e48a6a29a6c1d7c4b991f2814d",
+    "destinations": [
+      "examples/sdcard_upload_DAC_OLED/sdcard_upload_DAC_OLED.ino"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "smart_stand_iot/test_i2s_dac/test_i2s_dac.ino",
+    "size": 1688,
+    "sha256": "072d1bd0a55b75feb778103f2f6097fb2178630236660516a35c909dfa716a98",
+    "destinations": [
+      "examples/test_i2s_dac/test_i2s_dac.ino"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "smart_stand_iot/upload_on_SD_CARD/upload_on_SD_CARD.ino",
+    "size": 2540,
+    "sha256": "c2623f3aef37e0a0422a11c25b4d0abeb3d0ddedd2cedb81817ede807a0c58cc",
+    "destinations": [
+      "examples/upload_on_SD_CARD/upload_on_SD_CARD.ino"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "smart_stand_iot/upload_on_SD_CARD_and_play_on_dac/upload_on_SD_CARD_and_play_on_dac.ino",
+    "size": 4470,
+    "sha256": "12e7e2c22a7f333a8dac53a1545d2ca8298620ae31212107d0cb419569651e19",
+    "destinations": [
+      "examples/upload_on_SD_CARD_and_play_on_dac/upload_on_SD_CARD_and_play_on_dac.ino"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "Song 120 sec.wav",
+    "size": 10584044,
+    "sha256": "5ca7d2c1618cb8f42faef6cb26556eb58c2175658be29951f7e5119efea019ad",
+    "destinations": [],
+    "decision": "Deferred media/audio asset; publication rights not established."
+  },
+  {
+    "source": "sound1010.wav",
+    "size": 10584044,
+    "sha256": "07552707a79c5d4f82f2045ac2619ebc17a883f9ea7cc1bd7bd83c63a9bce4a0",
+    "destinations": [],
+    "decision": "Deferred media/audio asset; publication rights not established."
+  },
+  {
+    "source": "stand_3d_01.png",
+    "size": 795923,
+    "sha256": "fdae75d0f8c339f516fec4a83d4bce13b0296c74cfd26e3f32514c5953cfb718",
+    "destinations": [],
+    "decision": "Deferred media/audio asset; publication rights not established."
+  },
+  {
+    "source": "stand_3d_02.png",
+    "size": 378130,
+    "sha256": "35cb915136115cad833b45bf8e3c6492fd50e6ee107eb8f9f0b15ca4d4465cfe",
+    "destinations": [],
+    "decision": "Deferred media/audio asset; publication rights not established."
+  },
+  {
+    "source": "stand_3d_03.png",
+    "size": 946385,
+    "sha256": "ad55c0422494fbe6e0bf93bfd0510f231a02abcafb5f667972de45ce94ffc15d",
+    "destinations": [],
+    "decision": "Deferred media/audio asset; publication rights not established."
+  },
+  {
+    "source": "stand_last/build/esp32.esp32.esp32/boot_app0.bin",
+    "size": 8192,
+    "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "stand_last/build/esp32.esp32.esp32/build.options.json",
+    "size": 754,
+    "sha256": "5a66189ace4c055d177613fdbea340bd2cd0b27066d51beb441b6aac76833612",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "stand_last/build/esp32.esp32.esp32/flash_args",
+    "size": 187,
+    "sha256": "db198672e4bbbfe1d23bb7c66f954440091cab5498ed4d973df4dca992506824",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "stand_last/build/esp32.esp32.esp32/partitions.csv",
+    "size": 260,
+    "sha256": "46c75a0243c80cae6a1a95cc28b47a29ff6c8239d370986c39332596758c17de",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "stand_last/build/esp32.esp32.esp32/sdkconfig",
+    "size": 110991,
+    "sha256": "5f32c8f3c487f4f74f6de635cd9690bd04aec901b1429fd8fa86f626b422accd",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "stand_last/build/esp32.esp32.esp32/stand_last.ino.bin",
+    "size": 1114368,
+    "sha256": "227f3760c7413fce7fbd3a238cd628f20c02228c956708f10780af022d4147bc",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "stand_last/build/esp32.esp32.esp32/stand_last.ino.bootloader.bin",
+    "size": 25024,
+    "sha256": "408b544675fdea85800043f25da7fc533832d6280602e357f5e484d9754259bd",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "stand_last/build/esp32.esp32.esp32/stand_last.ino.elf",
+    "size": 19181092,
+    "sha256": "ce05a7003cd74440a45dee86e4877a807db947571a3d172490b77767e5b86554",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "stand_last/build/esp32.esp32.esp32/stand_last.ino.map",
+    "size": 20472543,
+    "sha256": "9478f781614f6d151e3ac0ac7542d4cba7fb58878946f9d053e53a99cd8c464c",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "stand_last/build/esp32.esp32.esp32/stand_last.ino.merged.bin",
+    "size": 4194304,
+    "sha256": "3bffd5184430e3fc07b4e10c24702f2bf2b3c2d9a2d75a26718e0b5425884ce0",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "stand_last/build/esp32.esp32.esp32/stand_last.ino.partitions.bin",
+    "size": 3072,
+    "sha256": "aaae2888c5a6a348004b5b436f47abb25ae32e72d9003902955a998eda723edd",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "stand_last/build/esp32.esp32.esp32.rar",
+    "size": 7857824,
+    "sha256": "f76ac6710bb442622bbcbad64f254dfa8ceb21d8687da1af40836c8079452700",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "stand_last/stand_last.ino",
+    "size": 27055,
+    "sha256": "fff47efbadade0fa81b534831c10e74623d8de3749d0e04d54edd2d6e95125d2",
+    "destinations": [
+      "firmware/stand_last/stand_last.ino"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "tessssst/build/esp32.esp32.esp32/boot_app0.bin",
+    "size": 8192,
+    "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "tessssst/build/esp32.esp32.esp32/build.options.json",
+    "size": 1156,
+    "sha256": "4c7cfa4e46996cfcc19472f29e9de4ae5555fda1e0d5e7c60bc6a06edf37c60f",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "tessssst/build/esp32.esp32.esp32/flash_args",
+    "size": 181,
+    "sha256": "0d66750142a7f26edc64c9b0f43bc7333f3a818e514f7e0b4064679529baa15c",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "tessssst/build/esp32.esp32.esp32/New folder/boot_app0.bin",
+    "size": 8192,
+    "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "tessssst/build/esp32.esp32.esp32/New folder/Command.txt",
+    "size": 103,
+    "sha256": "1d5db3989f998d9972fa692542f3d447efb3d2a4ac3bc28831ffd46151c49c72",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "tessssst/build/esp32.esp32.esp32/New folder/flash_args",
+    "size": 181,
+    "sha256": "0d66750142a7f26edc64c9b0f43bc7333f3a818e514f7e0b4064679529baa15c",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "tessssst/build/esp32.esp32.esp32/New folder/PCB_PCB_Smart_Stand_IOT_2026-04-28 (1).pdf",
+    "size": 227195,
+    "sha256": "4287a86285f6face28fbd485b9a7f7706db03963f6f8ddce1834b77b03a67d71",
+    "destinations": [
+      "hardware/exports/PCB_PCB_Smart_Stand_IOT_2026-04-28 (1).pdf"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "tessssst/build/esp32.esp32.esp32/New folder/Schematic_Smart_Stand_IOT_2026-04-28.pdf",
+    "size": 43793,
+    "sha256": "d91fae473cd86f06347715e65339be0dc20f92253a66b6dc1f51760ff0cd2a80",
+    "destinations": [
+      "hardware/exports/Schematic_Smart_Stand_IOT_2026-04-28.pdf"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "tessssst/build/esp32.esp32.esp32/New folder/tessssst.ino.bin",
+    "size": 1114368,
+    "sha256": "248815a46af8e02b686e1488972a0e1586544d37f44175774efeb36dfc577813",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "tessssst/build/esp32.esp32.esp32/New folder/tessssst.ino.bootloader.bin",
+    "size": 25024,
+    "sha256": "408b544675fdea85800043f25da7fc533832d6280602e357f5e484d9754259bd",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "tessssst/build/esp32.esp32.esp32/New folder/tessssst.ino.partitions.bin",
+    "size": 3072,
+    "sha256": "aaae2888c5a6a348004b5b436f47abb25ae32e72d9003902955a998eda723edd",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "tessssst/build/esp32.esp32.esp32/New folder.rar",
+    "size": 737595,
+    "sha256": "68d0d4e9b61a2434bff0d0f7a5000cff6d920468600f3dec3cf63e7ff89de0fa",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "tessssst/build/esp32.esp32.esp32/partitions.csv",
+    "size": 260,
+    "sha256": "46c75a0243c80cae6a1a95cc28b47a29ff6c8239d370986c39332596758c17de",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "tessssst/build/esp32.esp32.esp32/sdkconfig",
+    "size": 110991,
+    "sha256": "5f32c8f3c487f4f74f6de635cd9690bd04aec901b1429fd8fa86f626b422accd",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "tessssst/build/esp32.esp32.esp32/tessssst.ino.bin",
+    "size": 1114368,
+    "sha256": "248815a46af8e02b686e1488972a0e1586544d37f44175774efeb36dfc577813",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "tessssst/build/esp32.esp32.esp32/tessssst.ino.bootloader.bin",
+    "size": 25024,
+    "sha256": "408b544675fdea85800043f25da7fc533832d6280602e357f5e484d9754259bd",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "tessssst/build/esp32.esp32.esp32/tessssst.ino.elf",
+    "size": 19181132,
+    "sha256": "fd992c89cc394ae9c14c40cda0c363597fc5cc50db72d6e6c8e100dcf128ea3c",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "tessssst/build/esp32.esp32.esp32/tessssst.ino.map",
+    "size": 20471159,
+    "sha256": "68ff55da65b178e4255d88360b4bd693941ff3d389b73a4ee3de111c3368ee37",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "tessssst/build/esp32.esp32.esp32/tessssst.ino.merged.bin",
+    "size": 4194304,
+    "sha256": "d0c20e9643cb9052e71590788ab0e2b1e38d4411e8ab473781866933718492c6",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "tessssst/build/esp32.esp32.esp32/tessssst.ino.partitions.bin",
+    "size": 3072,
+    "sha256": "aaae2888c5a6a348004b5b436f47abb25ae32e72d9003902955a998eda723edd",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "tessssst/Smart_Stand/config/config.h",
+    "size": 598,
+    "sha256": "628bb3a765db24d60118b5ca960ca93f2b372552b454a00ef0e44cecd2fd96d9",
+    "destinations": [
+      "archive/modular-rewrite/Smart_Stand/config/config.h"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "tessssst/Smart_Stand/config/pins.h",
+    "size": 861,
+    "sha256": "19f28f2825be846f0d87fd5511a1c5a64c04f91bea383e956e1f10ace13bc012",
+    "destinations": [
+      "archive/modular-rewrite/Smart_Stand/config/pins.h"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "tessssst/Smart_Stand/main.cpp",
+    "size": 12716,
+    "sha256": "7d152c3ad8fe5364ebedfc16c6a454af919b80e00f8f90c2ef697e60ca9f82f5",
+    "destinations": [
+      "archive/modular-rewrite/Smart_Stand/main.cpp"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "tessssst/Smart_Stand/modules/audio/AudioPlayer.cpp",
+    "size": 4583,
+    "sha256": "d2b72875ace819c9065ad6e61213ed76217e1fca558b08e276360155ba88a345",
+    "destinations": [
+      "archive/modular-rewrite/Smart_Stand/modules/audio/AudioPlayer.cpp"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "tessssst/Smart_Stand/modules/audio/AudioPlayer.h",
+    "size": 2246,
+    "sha256": "0e338b779db24a0afa66e7af8ec71db896a9ff47b9022edb109b1be7910169f7",
+    "destinations": [
+      "archive/modular-rewrite/Smart_Stand/modules/audio/AudioPlayer.h"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "tessssst/Smart_Stand/modules/display/DisplayManager.cpp",
+    "size": 5506,
+    "sha256": "f58083bef13f5fdd5bf363e60d18e6fed6298909bc0a4296252cb922abe9d4dc",
+    "destinations": [
+      "archive/modular-rewrite/Smart_Stand/modules/display/DisplayManager.cpp"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "tessssst/Smart_Stand/modules/display/DisplayManager.h",
+    "size": 2262,
+    "sha256": "5cb147d87665d6a2fcd1804fa2d45441e55360cd2af7df76665e13c895aea12a",
+    "destinations": [
+      "archive/modular-rewrite/Smart_Stand/modules/display/DisplayManager.h"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "tessssst/Smart_Stand/modules/fan/FanController.cpp",
+    "size": 2316,
+    "sha256": "7dd03bfbfbf1ab79b45ecb280c70510ebdf85dcf99be96e7695a28806b462b06",
+    "destinations": [
+      "archive/modular-rewrite/Smart_Stand/modules/fan/FanController.cpp"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "tessssst/Smart_Stand/modules/fan/FanController.h",
+    "size": 1937,
+    "sha256": "d48b35e680b2d22e4d4da52d132b9a8a14994e92fbe35608505bfb609604ae2a",
+    "destinations": [
+      "archive/modular-rewrite/Smart_Stand/modules/fan/FanController.h"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "tessssst/Smart_Stand/modules/input/InputHandler.cpp",
+    "size": 2760,
+    "sha256": "1aec01a9e16b49aeca9342f43ef7c2b75bf0324abd97d79e273077589a5042d5",
+    "destinations": [
+      "archive/modular-rewrite/Smart_Stand/modules/input/InputHandler.cpp"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "tessssst/Smart_Stand/modules/input/InputHandler.h",
+    "size": 1826,
+    "sha256": "cd4765e2e71a5758e2c43f1c744720bbaa75a39014a9591daa330c0a1df2a0e4",
+    "destinations": [
+      "archive/modular-rewrite/Smart_Stand/modules/input/InputHandler.h"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "tessssst/Smart_Stand/modules/led/LEDController.cpp",
+    "size": 3041,
+    "sha256": "8591f8597b1bc914fa99d661d3c2ef8af9cb02aa3605727ec657c450835d38c6",
+    "destinations": [
+      "archive/modular-rewrite/Smart_Stand/modules/led/LEDController.cpp"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "tessssst/Smart_Stand/modules/led/LEDController.h",
+    "size": 1745,
+    "sha256": "2c978d779b9897a1803882be1f3dd8e4e91ff2a6fbcfd12db20f3cc7704ec761",
+    "destinations": [
+      "archive/modular-rewrite/Smart_Stand/modules/led/LEDController.h"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "tessssst/Smart_Stand/modules/storage/SDManager.cpp",
+    "size": 979,
+    "sha256": "8f8ee1125969103a16097ab69ec88b39f4bf214316acc0ee02d40312266312d9",
+    "destinations": [
+      "archive/modular-rewrite/Smart_Stand/modules/storage/SDManager.cpp"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "tessssst/Smart_Stand/modules/storage/SDManager.h",
+    "size": 915,
+    "sha256": "0623a6cb17282562d09e80b30396621589b0d2b915a6ec1e40f9adf1d529d75a",
+    "destinations": [
+      "archive/modular-rewrite/Smart_Stand/modules/storage/SDManager.h"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "tessssst/Smart_Stand/modules/temperature/TempSensor.cpp",
+    "size": 756,
+    "sha256": "1ff30cb2b15624f5e0c23e204bb8d20fe8a21480becfdb578ff0d3f35c3c1301",
+    "destinations": [
+      "archive/modular-rewrite/Smart_Stand/modules/temperature/TempSensor.cpp"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "tessssst/Smart_Stand/modules/temperature/TempSensor.h",
+    "size": 1062,
+    "sha256": "a0ae9d2c5e89fa0c4af827b1f28850ef5efbada2f930f919a902c4c5a19cd1fb",
+    "destinations": [
+      "archive/modular-rewrite/Smart_Stand/modules/temperature/TempSensor.h"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "tessssst/Smart_Stand/modules/web/WebServer.cpp",
+    "size": 2897,
+    "sha256": "88c9a6c669ea3ee49999828033514011429d7b82f05a6f5cde6b95d7edc10dd0",
+    "destinations": [
+      "archive/modular-rewrite/Smart_Stand/modules/web/WebServer.cpp"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "tessssst/Smart_Stand/modules/web/WebServer.h",
+    "size": 1371,
+    "sha256": "14abee39a03290084d0ee69204630b9cad419cc576d06747c9a652bc1466ace5",
+    "destinations": [
+      "archive/modular-rewrite/Smart_Stand/modules/web/WebServer.h"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "tessssst/Smart_Stand/utils/Constants.cpp",
+    "size": 1343,
+    "sha256": "4c2a128397e78153ffa976910d348abd416fdd31dea303d1eb2f999b24d7631c",
+    "destinations": [
+      "archive/modular-rewrite/Smart_Stand/utils/Constants.cpp"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "tessssst/Smart_Stand/utils/Constants.h",
+    "size": 1125,
+    "sha256": "6fcc2fd64835c7862434b5872e1b2ab2614d2464675aa955f24532d77aa577d7",
+    "destinations": [
+      "archive/modular-rewrite/Smart_Stand/utils/Constants.h"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "tessssst/Smart_Stand/utils/Timer.cpp",
+    "size": 244,
+    "sha256": "0c75affceb0819d1721012719d483adf5d0a253553fa1e201a054848d8e044d3",
+    "destinations": [
+      "archive/modular-rewrite/Smart_Stand/utils/Timer.cpp"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "tessssst/Smart_Stand/utils/Timer.h",
+    "size": 492,
+    "sha256": "b27f791380f6b30f89cfa41e35dcae7b6a7687b361cc81fb92c10885fd732032",
+    "destinations": [
+      "archive/modular-rewrite/Smart_Stand/utils/Timer.h"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "tessssst/tessssst.ino",
+    "size": 27055,
+    "sha256": "fff47efbadade0fa81b534831c10e74623d8de3749d0e04d54edd2d6e95125d2",
+    "destinations": [
+      "archive/tessssst/tessssst.ino"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "test_bin/build/esp32.esp32.esp32/boot_app0.bin",
+    "size": 8192,
+    "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "test_bin/build/esp32.esp32.esp32/build.options.json",
+    "size": 752,
+    "sha256": "704dfb3544e54a989097b3955365a1f4df1da3658393a2b3d211018fce60f948",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "test_bin/build/esp32.esp32.esp32/flash_args",
+    "size": 181,
+    "sha256": "01c90303565cc72b11d66aa2b4febd5adec17a1ea05197d38a4296873e3d239a",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "test_bin/build/esp32.esp32.esp32/partitions.csv",
+    "size": 260,
+    "sha256": "46c75a0243c80cae6a1a95cc28b47a29ff6c8239d370986c39332596758c17de",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "test_bin/build/esp32.esp32.esp32/sdkconfig",
+    "size": 110991,
+    "sha256": "5f32c8f3c487f4f74f6de635cd9690bd04aec901b1429fd8fa86f626b422accd",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "test_bin/build/esp32.esp32.esp32/sketch_apr22a.ino.bin",
+    "size": 283840,
+    "sha256": "deecdd42598e27414cac211549c7306e9aab6cb0f0b685a65728f0ffaae2ecb8",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "test_bin/build/esp32.esp32.esp32/sketch_apr22a.ino.bootloader.bin",
+    "size": 25024,
+    "sha256": "408b544675fdea85800043f25da7fc533832d6280602e357f5e484d9754259bd",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "test_bin/build/esp32.esp32.esp32/sketch_apr22a.ino.elf",
+    "size": 5677876,
+    "sha256": "c71f8c755a594f618af9d09f87f9b29dcadd340b6bb970a925c2cd31a72f90c3",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "test_bin/build/esp32.esp32.esp32/sketch_apr22a.ino.map",
+    "size": 12064996,
+    "sha256": "91611346c2e33750df73e8902cbfaadffa41efa3f01c5a0f31c2a55e23ea67d2",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "test_bin/build/esp32.esp32.esp32/sketch_apr22a.ino.merged.bin",
+    "size": 4194304,
+    "sha256": "ae58e75776de50020a6bba76db758988c42fc493c8ee97bf34a22eeb8b34bf68",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "test_bin/build/esp32.esp32.esp32/sketch_apr22a.ino.partitions.bin",
+    "size": 3072,
+    "sha256": "aaae2888c5a6a348004b5b436f47abb25ae32e72d9003902955a998eda723edd",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "test_bin/build/esp32.esp32.esp32/test_bin.ino.bin",
+    "size": 283840,
+    "sha256": "26676221d23c4d91ae3aceea6f537454742766a5f0afa6746b06d5a6c074e64d",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "test_bin/build/esp32.esp32.esp32/test_bin.ino.bootloader.bin",
+    "size": 25024,
+    "sha256": "408b544675fdea85800043f25da7fc533832d6280602e357f5e484d9754259bd",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "test_bin/build/esp32.esp32.esp32/test_bin.ino.elf",
+    "size": 5677800,
+    "sha256": "8a0fa9fc9a072384dde028cb678824fd2ab2b8af4d44ea0a7abd204cb1afcd69",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "test_bin/build/esp32.esp32.esp32/test_bin.ino.map",
+    "size": 12064831,
+    "sha256": "d475f80103a9885eb3e720f33ed358542247c94e3e02f38b655b040dc5d5155f",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "test_bin/build/esp32.esp32.esp32/test_bin.ino.merged.bin",
+    "size": 4194304,
+    "sha256": "04e225bb6ff476ea71a0488955ad15cf297bdd114056196ec03f09cf7ca5a676",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "test_bin/build/esp32.esp32.esp32/test_bin.ino.partitions.bin",
+    "size": 3072,
+    "sha256": "aaae2888c5a6a348004b5b436f47abb25ae32e72d9003902955a998eda723edd",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "test_bin/test_bin.ino",
+    "size": 573,
+    "sha256": "5b17ba8f2622bea1931075374dacc844dbd6e524c7642b36ec0c05185ce139bc",
+    "destinations": [],
+    "decision": "Superseded prototype/setup helper; inventoried, not selected. See variant discussion."
+  },
+  {
+    "source": "Test_Ocean.wav",
+    "size": 10584044,
+    "sha256": "51072fd411fb910a441bf2c27ac175e56b901b4cfdd332a616158cfd9801c615",
+    "destinations": [],
+    "decision": "Deferred media/audio asset; publication rights not established."
+  },
+  {
+    "source": "test_rain.wav",
+    "size": 55195122,
+    "sha256": "5f7671a7ae2d419252dbfbeea9487ade3712737db16726e39fcef804b15dd5e0",
+    "destinations": [],
+    "decision": "Deferred media/audio asset; publication rights not established."
+  },
+  {
+    "source": "Untitled-1.pdf",
+    "size": 2028202,
+    "sha256": "4e67c05a5e077e53bd00c6ac49ce3ba0024705f911fc72d2f84125bd1e37f102",
+    "destinations": [
+      "hardware/exports/Untitled-1.pdf"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "Untitled-1.png",
+    "size": 383854,
+    "sha256": "1d2091b63b225a25bd85fe0ecb0b3c4cd9a2f5475a0db9be484874c71b53d3d8",
+    "destinations": [],
+    "decision": "Deferred media/audio asset; publication rights not established."
+  }
+]
